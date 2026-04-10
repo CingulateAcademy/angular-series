@@ -1,0 +1,38 @@
+.controls-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top:20px;
+}
+
+.main-controls{
+    display: flex;
+    gap:10px;
+}
+
+.btn{
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background: #fff;
+    transition:0.2s;
+}
+
+.btn:hover{
+    background-color: #f0f0f0;
+}
+
+.btn-reset{
+    background-color: #ff4757;
+    color:white;
+    border: none;
+    width:100%;
+    max-width:210px;
+}
+
+.btn-reset:hover{
+    background-color:#ff6b81;
+}
